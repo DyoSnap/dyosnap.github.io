@@ -1,0 +1,57 @@
+Package: dyosnap
+Architecture: amd64
+Version: 1.5.5-1
+Priority: optional
+Section: graphics
+Maintainer: Philipp Schuler <76153816+pschu13r@users.noreply.github.com>
+Installed-Size: 18994
+Depends: ffmpeg, libc6 (>= 2.39), libpipewire-0.3-0t64 (>= 0.3.1)
+Filename: pool/main/d/dyosnap/dyosnap_1.5.5-1_amd64.deb
+Size: 5141972
+MD5sum: e07e1b4d9bd0d9846e9967a065fc2465
+SHA1: 9fdfb36ecaf191e1b3f5fac1a21a1030689ab1cd
+SHA256: c546ee773924c222a43e3b7b54a9142fd77678bf23ba190bd9b4c0900b96872d
+SHA512: a69c1eec0b8c0adf4ab4cf6bab789b21ec1320650eb00ad3045293468825d16bbcb356efc2865aaebb1ce7b29dd77ed70e6c04bae10887bfcf782a6a0c4c9067
+Homepage: https://github.com/pschu13r/dyosnap
+Description: Screenshots and screen recordings, saved locally
+ A light screenshot and screen-recording app for Wayland desktops (GNOME, KDE
+ Plasma). It saves locally and copies every capture to the clipboard.
+
+Package: dyosnap
+Architecture: amd64
+Version: 1.5.6-1
+Priority: optional
+Section: graphics
+Maintainer: Philipp Schuler <76153816+pschu13r@users.noreply.github.com>
+Installed-Size: 19041
+Depends: ffmpeg, libc6 (>= 2.39), libpipewire-0.3-0t64 (>= 0.3.1)
+Filename: pool/main/d/dyosnap/dyosnap_1.5.6-1_amd64.deb
+Size: 5165136
+MD5sum: 4da72a1ede38d1a115078d18be7bdd2e
+SHA1: 6d369aafa9af3446a794b5c36a2b8a9f96e78a3b
+SHA256: c9e317813a6512269d098c7e4bae60f87da1bf31008530b1c44ecc07b67a1ba7
+SHA512: 943f39867d2a3fb047f3ba57fc4e2ffd324008721a7835212309f684cb61f74f03bbdcb5580afe5b3cef2f223c9db6508bfda0a7d2d36fde9d7f9f53be5fea17
+Homepage: https://github.com/pschu13r/dyosnap
+Description: Screenshots and screen recordings, saved locally
+ A light screenshot and screen-recording app for Wayland desktops (GNOME, KDE
+ Plasma). It saves locally and copies every capture to the clipboard.
+
+Package: dyosnap
+Architecture: amd64
+Version: 1.6.0-1
+Priority: optional
+Section: graphics
+Maintainer: Philipp Schuler <76153816+pschu13r@users.noreply.github.com>
+Installed-Size: 19040
+Depends: ffmpeg, libc6 (>= 2.39), libpipewire-0.3-0t64 (>= 0.3.1)
+Filename: pool/main/d/dyosnap/dyosnap_1.6.0-1_amd64.deb
+Size: 5167156
+MD5sum: 7780b658233551cceb92fb9502898506
+SHA1: 1638fba9a8ff55a2784ac1f96243343bb1f49387
+SHA256: bbe8688c5fd4bc9137a0caa83b58f049beb0d124327d32407b896f4bc189c21d
+SHA512: 1435436376c9c568b4e6f14642afb037d4e0e32f605056425f8484cde4acfc809b36d6da0950ad67ba02350eeedb8b4a9a96104178ee717c65721d7a344a3bbc
+Homepage: https://github.com/pschu13r/dyosnap
+Description: Screenshots and screen recordings, saved locally
+ A light screenshot and screen-recording app for Wayland desktops (GNOME, KDE
+ Plasma). It saves locally and copies every capture to the clipboard.
+

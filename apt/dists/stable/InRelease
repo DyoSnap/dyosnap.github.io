@@ -1,0 +1,51 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Acquire-By-Hash: yes
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Tue, 08 Dec 2026 09:48:21 +0000
+Label: DyoSnap
+Origin: DyoSnap
+Suite: stable
+MD5Sum:
+ 601001696c816c460e7158c7954928e9              165 Release
+ 98aebb0e6d940589c9d8e2e014ad36f0             2631 main/binary-amd64/Packages
+ d0b35f3a154af4397ad4c932b66b80ed             1005 main/binary-amd64/Packages.gz
+ 5128b9ee5e7685eb72d29692cdca8b44             2631 main/binary-arm64/Packages
+ 37f3a5a8fa2656e11bc336c47f7688af             1000 main/binary-arm64/Packages.gz
+SHA1:
+ 79c63631237287fb7330d40f17957addba61d9cd              165 Release
+ 3b66aa1d5214391211e57f7d297c1b5d72c8c967             2631 main/binary-amd64/Packages
+ e9cbcde01b1a20c6b0bd90510f339526751775d8             1005 main/binary-amd64/Packages.gz
+ d3f02e22342a8f419e89b7e8c411f7224f717209             2631 main/binary-arm64/Packages
+ 31eb2c31da0eee5fd3aeb224d24d1bd0e8cbcee7             1000 main/binary-arm64/Packages.gz
+SHA256:
+ d8aadea5b602c5682d0fe5b0c9b47032bef68ba45b6eefe55e80c4d2fe4e4030              165 Release
+ 9220bf35e10f83b911395f1d17548ffc335d872fdc72f67e61ed6e9af8d71742             2631 main/binary-amd64/Packages
+ bf8de76f8c89d64059f5786f8120c2d168684dec3c4c5252472b68ad01d96751             1005 main/binary-amd64/Packages.gz
+ d36017e7864608994b4d35a525c58d319eaf07d2c99b8ba695109f00ff202172             2631 main/binary-arm64/Packages
+ 9800ddcddd4ad53c005f052c76146d4d4954bd66353d34735c8262277ebd67e7             1000 main/binary-arm64/Packages.gz
+SHA512:
+ e4c5344667b7c0f36a422bfdfeab46020d0ea684ffbbc8d1cc6f5e9ff3d40305c45148e562fe2ac936d6f20389cafde9d5f3850c33ffb8acba659efbd36f6678              165 Release
+ 1bec631ce21776ab82d4a43efcd8cf6ce41d3d1372c4ad7183d12c3c6cd4c0808e9530f0edfe1474a239758c9dd7573ecf4469d314acd620e5d0f0ea014842aa             2631 main/binary-amd64/Packages
+ ad81b1d8391391c2bf2e765dbf67549a49be07f3277f4ec29e8fc5deade1abb7feaca6aa1fd7f65c250773ef50cc2e7ff20697b9152076743306b19594722ad9             1005 main/binary-amd64/Packages.gz
+ c0d56cd21f00e629ebd0164c0836d6b8892a1599196ce265fb9e676e2fc750df107751b51a1ff96359b4d52f4f8a8d9a6cfaa4316ef19070ea40c0d9dec3e13f             2631 main/binary-arm64/Packages
+ 8b32be1d1d40a778920c582b0106365189ee5c9eae5a4cb69ab7575b5da1efb7b56e5e0708c06463bfeb52a2fece15bbca2acf2b360dd3fd665c39a0f9e487ba             1000 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEaarqDNXc9OkRFdIf46i2ApMmxx0FAmsX0mUACgkQ46i2ApMm
+xx37HxAAnUeEI2vWdonTuPHLLy3uzwHxyJBEEcrbDMihlRu7Ml2l2J6iTmJw0pY5
++a3/Y9ijkzTFwj/VI4CfFIRi7CLBM4NXAj7txV1tc4brKVzNKVWnRezbDi21x718
+PcteDY4rf3K7vUu448EvAx2Sq56nxoUO0DP2tYpxO4lDzb8PPUVWE/QkDu0JSISX
+7HSRQlTL/C14JxxcIjLkkbM32uzRgip0TNOMKYtnwxky+zWbWd/q/Pru454VYcxN
+AXvB1nMWkspYKSVvvtrhWOneDQQmxhdfu90IgO3xYeO9XcbK9UrglHbcPPn60oQe
+S48MkdeTPVAhiLP8kK8LJcY9CaQ9jNkD0exmmQLGtFeiSxSwnM1Tru/wtY3ctPRy
+GOtfPqLJNjSP8DJW56gc6x6GSDIpxkQMPkqMWGNXaP8QFN7L5rM4c6bY+pGb6kN6
+WfCnjp8RDSNVTzFxzyJ1uXqbjfU83g/UfiWsowDdDy4rgjQo8vCbjTiFvwwrcNc1
+qenKwZLRKZ53SMy9cQxFMJX/fbzju8mG99bkGM/XxhFBpy08DS3uqt8LoZIDbwpM
+Paye6DvJGBDAKjyjdNmr925TzIOBBk1f2rb8krVTu6ZVXb477tNsr8KxJK765RzH
+uLrGY/02WPTEnelzpLxDcTNb/TgexIkPLfWJFc6lF0oQDWScZLU=
+=bzgv
+-----END PGP SIGNATURE-----
